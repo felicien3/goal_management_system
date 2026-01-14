@@ -1,0 +1,277 @@
+/* Main Container */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f0f4ff, #e0e7ff);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160vh;
+  margin-left: 150px;
+}
+
+.app-wrapper {
+  max-width: 56rem;
+  width: 100%;
+}
+
+.app-card {
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  padding: 3rem;
+}
+
+.app-header h1 {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.app-header p {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+/* Goal Input Section */
+.goal-input-section {
+  margin-bottom: 1.5rem;
+}
+
+.goal-input-wrapper {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.goal-input-wrapper input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.goal-input-wrapper input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+}
+
+.goal-input-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+.goal-add-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.goal-add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.error-message {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+/* Goals List */
+.goals-list {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.no-goals-message {
+  color: #6b7280;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.95rem;
+}
+
+.goal-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid #e5e7eb;
+  background-color: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.goal-item.achieved {
+  background-color: #dcfce7;
+  border-color: #86efac;
+}
+
+/* Checkbox */
+.goal-checkbox {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.25rem;
+  border: 2px solid #d1d5db;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.goal-checkbox:hover {
+  border-color: #10b981;
+}
+
+.goal-checkbox.checked {
+  background-color: #10b981;
+  border-color: #10b981;
+}
+
+.goal-checkbox svg {
+  width: 1rem;
+  height: 1rem;
+  color: white;
+}
+
+/* Goal Text */
+.goal-text {
+  flex: 1;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+.goal-text.achieved {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+/* Edit Mode */
+.goal-edit-input {
+  flex: 1;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.goal-edit-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+}
+
+/* Action Buttons */
+.goal-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.goal-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.goal-btn:hover {
+  transform: scale(1.1);
+}
+
+.goal-btn.edit {
+  color: #3b82f6;
+}
+
+.goal-btn.delete {
+  color: #ef4444;
+}
+
+.goal-btn.save {
+  color: #10b981;
+}
+
+.goal-btn.cancel {
+  color: #6b7280;
+}
+
+/* Statistics */
+.statistics-section {
+  background: linear-gradient(to right, #3b82f6, #4f46e5);
+  color: white;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.statistics-section h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 1.875rem;
+  font-weight: bold;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .app-container {
+    padding: 1rem;
+  }
+
+  .app-card {
+    padding: 1rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .goal-input-wrapper {
+    flex-direction: column;
+  }
+
+  .goal-add-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .statistics-grid {
+    grid-template-columns: 1fr;
+  }
+}
